@@ -1,7 +1,8 @@
 {
   "expo": {
-    "name": "SomBusca",
+    "name": "Sombusca",
     "slug": "sombusca-mobile",
+    "scheme": "sombusca",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -11,12 +12,12 @@
       "bundleIdentifier": "br.usjt.sombusca"
     },
     "android": {
-      "package": "br.usjt.sombusca",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
+        "monochromeImage": "./assets/android-icon-monochrome.png",
+        "package": "br.usjt.sombusca"
       }
     },
     "web": {
@@ -25,7 +26,6 @@
     "plugins": [
       "expo-router",
       "expo-status-bar"
-    ],
-    "scheme": "sombusca"
+    ]
   }
 }

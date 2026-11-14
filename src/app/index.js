@@ -110,7 +110,7 @@ export default function TelaBusca() {
         </View>
       </View>
 
-      {/* Mostra um estado diferente conforme a variável "estado" */}
+      {/* Mostra um estado diferente confosrme a variável "estado" */}
       {estado === 'inicio' && (
         <Estado tipo="vazio" mensagem="Digite um artista e toque em Buscar." />
       )}
@@ -152,90 +152,3 @@ export default function TelaBusca() {
     </View>
   );
 }
-
-// Estilos da tela
-const estilos = StyleSheet.create({
-  // Tela inteira
-  tela: {
-    // Ocupa todo o espaço disponível
-    flex: 1,
-  },
-  // Bloco de busca no topo
-  busca: {
-    // Espaço interno
-    padding: espaco.g,
-    // Espaço entre rótulo e linha
-    gap: espaco.m,
-    // Fundo branco
-    backgroundColor: cores.superficie,
-  },
-  // Rótulo do campo
-  rotulo: {
-    // Seminegrito
-    fontWeight: '600',
-    // Cor principal
-    color: cores.texto,
-    // Tamanho
-    fontSize: 15,
-  },
-  // Linha com campo + botão
-  linha: {
-    // Lado a lado
-    flexDirection: 'row',
-    // Espaço entre eles
-    gap: espaco.m,
-  },
-  // Campo de texto
-  campo: {
-    // Ocupa o espaço que sobra ao lado do botão
-    flex: 1,
-    // Altura mínima de toque
-    minHeight: 48,
-    // Espaço interno nas laterais
-    paddingHorizontal: espaco.g,
-    // Borda visível (contraste ≥ 3:1)
-    borderWidth: 2,
-    // Cor da borda
-    borderColor: cores.borda,
-    // Cantos arredondados
-    borderRadius: raio,
-    // Tamanho do texto digitado
-    fontSize: 16,
-    // Cor do texto digitado
-    color: cores.texto,
-  },
-  // Botão Buscar
-  botao: {
-    // Altura mínima de toque
-    minHeight: 48,
-    // Espaço nas laterais
-    paddingHorizontal: espaco.g,
-    // Centraliza o texto na vertical
-    justifyContent: 'center',
-    // Cor de destaque: ação principal
-    backgroundColor: cores.primaria,
-    // Cantos arredondados
-    borderRadius: raio,
-  },
-  // Texto do botão
-  textoBotao: {
-    // Cor sobre a primária
-    color: cores.textoNaPrimaria,
-    // Negrito
-    fontWeight: '700',
-    // Tamanho
-    fontSize: 16,
-  },
-  // Espaço interno da lista
-  lista: {
-    // Espaço em volta dos cartões
-    padding: espaco.g,
-  },
-  // Texto "N músicas encontradas"
-  contagem: {
-    // Cor secundária
-    color: cores.textoSuave,
-    // Espaço abaixo
-    marginBottom: espaco.m,
-  },
-});

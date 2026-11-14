@@ -86,29 +86,5 @@ const estilos = StyleSheet.create({
     // Pequeno espaço entre título e info
     gap: espaco.p,
   },
-  // Nome da música
-  titulo: {
-    // Tamanho da fonte
-    fontSize: 16,
-    // Seminegrito
-    fontWeight: '600',
-    // Cor do texto principal
-    color: cores.texto,
-  },
-  // Artista · Álbum
-  info: {
-    // Um pouco menor que o título
-    fontSize: 14,
-    // Cor secundária
-    color: cores.textoSuave,
-  },
-  // Seta "›"
-  seta: {
-    // Seta grande para ser bem visível
-    fontSize: 28,
-    // Cor secundária, sem competir com o conteúdo
-    color: cores.textoSuave,
-    // Espaço à direita
-    paddingRight: espaco.m,
-  },
+  // ... (titulo, info e seta: ver o arquivo)
 });
